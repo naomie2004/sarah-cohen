@@ -1,0 +1,1 @@
+import{t as e}from"./Aurora.CXmcPeJg.js";import{t}from"./jsx-runtime.Nl6Uf-3t.js";var n=t();function r(){return n.jsx(e,{paused:!0,className:`size-full`,opacity:.6,colorStops:[`#a29aac`,`#d3ac9a`,`#dcbdad`],speed:.5,blend:.6,glow:.6,height:.6,amplitude:1,layers:2})}export{r as default};
